@@ -24,7 +24,7 @@ It connects to a Node.js + Express + MongoDB backend via REST API.
 ## ⚙️ Setup & Installation
 
 1. Clone this repo:
-   git clone https://github.com/YOUR-USERNAME/school-project-frontend.git
+   git clone https://github.com/Sarhad-devolper/School-Project-Frontend.git
 
 2. Install dependencies:
    npm install
@@ -43,6 +43,5 @@ It connects to a Node.js + Express + MongoDB backend via REST API.
 
 | Repo | Description |
 |------|-------------|
-| [school-project-frontend](https://github.com/Sarhad-devolper/School-Project-Frontend) 
-| This repo — the UI |
+| [school-project-frontend](https://github.com/Sarhad-devolper/School-Project-Frontend) | This repo — the UI |
 | [school-project-backend](https://github.com/Sarhad-devolper/School-Project-Backend) | Node.js + MongoDB API |
